@@ -25,10 +25,10 @@ FONT = cv2.FONT_HERSHEY_SIMPLEX
 
 # Dimensions
 # ADJUST THESE VALUES TO FIT YOUR SCREEN RESOLUTION AND PREFERENCES
-H_SCREEN = int(720*1.5)
-W_COL_SIDE = int(480*1.5) #420
-W_COL_MID  = int(260*1.5) #300 # Slightly wider for better text fit
-SPACER_W   = int(10*1.5)
+H_SCREEN = int(720*0.75)
+W_COL_SIDE = int(480*0.75) #420
+W_COL_MID  = int(260*0.75) #300 # Slightly wider for better text fit
+SPACER_W   = int(10*0.75)
 
 # --- 2. GRAPHICS ENGINE (The Polish) ---
 
